@@ -1,0 +1,20 @@
+# SPML Task 1 — Applied ML Domain
+# RAG Pipeline Requirements
+# Install with: pip install -r requirements.txt
+
+# ── Core RAG dependencies ─────────────────────────────────────────────────────
+groq>=0.9.0                    # Groq API — free LLM (llama-3.3-70b-versatile)
+sentence-transformers>=2.6.0   # Sentence-BERT embeddings (all-MiniLM-L6-v2)
+torchvision>=0.27.0            # Required by the installed torch/transformers stack
+faiss-cpu>=1.7.4               # FAISS vector index (use faiss-gpu if GPU available)
+pymupdf>=1.24.0                # PDF text extraction (imported as fitz)
+
+# ── Data & utilities ──────────────────────────────────────────────────────────
+numpy>=1.24.0
+requests>=2.31.0
+
+# ── UI ────────────────────────────────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── Visualisation (for notebook analysis) ────────────────────────────────────
+matplotlib>=3.8.0
